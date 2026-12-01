@@ -1,33 +1,3647 @@
 [
   {
-    "id": "signature",
-    "name": "Signature",
+    "line_id": "signature",
+    "line_name": "Signature",
     "dolls": [
       {
-        "doll_id": "clawdeen-wolf-signature",
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
         "character_id": "clawdeen-wolf",
-        "doll_image": "/images/dolls/clawdeen_sig.png"
+        "doll_id": "clawdeen-wolf-signature",
+        "doll_image": "images/character-dolls/clawdeen-wolf/signature.png"
       },
       {
-        "doll_id": "draculaura-signature",
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
         "character_id": "draculaura",
-        "doll_image": "/images/dolls/drac_sig.png"
+        "doll_id": "draculaura-signature",
+        "doll_image": "images/character-dolls/draculaura/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-signature",
+        "doll_image": "images/character-dolls/frankie-stein/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-signature",
+        "doll_image": "images/character-dolls/ghoulia-yelps/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "holt-hyde",
+        "doll_id": "holt-hyde-signature",
+        "doll_image": "images/character-dolls/holt-hyde/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-signature",
+        "doll_image": "images/character-dolls/lagoona-blue/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-signature",
+        "doll_image": "images/character-dolls/cleo-de-nile/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "deuce-gorgon",
+        "doll_id": "deuce-gorgon-signature",
+        "doll_image": "images/character-dolls/deuce-gorgon/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "operetta",
+        "doll_id": "operetta-signature",
+        "doll_image": "images/character-dolls/operetta/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "nefera-de-nile",
+        "doll_id": "nefera-de-nile-signature",
+        "doll_image": "images/character-dolls/nefera-de-nile/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "jackson-jekyll",
+        "doll_id": "jackson-jekyll-signature",
+        "doll_image": "images/character-dolls/jackson-jekyll/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "toralei-stripe",
+        "doll_id": "toralei-stripe-signature",
+        "doll_image": "images/character-dolls/toralei-stripe/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "robecca-steam",
+        "doll_id": "robecca-steam-signature",
+        "doll_image": "images/character-dolls/robecca-steam/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "venus-mcflytrap",
+        "doll_id": "venus-mcflytrap-signature",
+        "doll_image": "images/character-dolls/venus-mcflytrap/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "rochelle-goyle",
+        "doll_id": "rochelle-goyle-signature",
+        "doll_image": "images/character-dolls/rochelle-goyle/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "howleen-wolf",
+        "doll_id": "howleen-wolf-signature",
+        "doll_image": "images/character-dolls/howleen-wolf/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "meowlody",
+        "doll_id": "meowlody-signature",
+        "doll_image": "images/character-dolls/meowlody/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "purrsephone",
+        "doll_id": "purrsephone-signature",
+        "doll_image": "images/character-dolls/purrsephone/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "jane-boolittle",
+        "doll_id": "jane-boolittle-signature",
+        "doll_image": "images/character-dolls/jane-boolittle/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "catty-noir",
+        "doll_id": "catty-noir-signature",
+        "doll_image": "images/character-dolls/catty-noir/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "casta-fierce",
+        "doll_id": "casta-fierce-signature",
+        "doll_image": "images/character-dolls/casta-fierce/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "finnegan-wake",
+        "doll_id": "finnegan-wake-signature",
+        "doll_image": "images/character-dolls/finnegan-wake/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "spectra-vondergeist",
+        "doll_id": "spectra-vondergeist-signature",
+        "doll_image": "images/character-dolls/spectra-vondergeist/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "abbey-bominable",
+        "doll_id": "abbey-bominable-signature",
+        "doll_image": "images/character-dolls/abbey-bominable/signature.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Signature",
+        "character_id": "headless-headmistress-bloodgood",
+        "doll_id": "headless-headmistress-bloodgood-signature",
+        "doll_image": "images/character-dolls/headless-headmistress-bloodgood/signature.png"
       }
     ]
   },
   {
-    "id": "schools-out",
-    "name": "School's Out",
+    "line_id": "schools-out",
+    "line_name": "School’s Out",
     "dolls": [
       {
-        "doll_id": "clawdeen-wolf-schools-out",
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "School’s Out",
         "character_id": "clawdeen-wolf",
-        "doll_image": "/images/dolls/clawdeen_so.png"
+        "doll_id": "clawdeen-wolf-schools-out",
+        "doll_image": "images/character-dolls/clawdeen-wolf/schools-out.png"
       },
       {
-        "doll_id": "frankie-stein-schools-out",
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "School’s Out",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-schools-out",
+        "doll_image": "images/character-dolls/cleo-de-nile/schools-out.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "School’s Out",
         "character_id": "frankie-stein",
-        "doll_image": "/images/dolls/frankie_so.png"
+        "doll_id": "frankie-stein-schools-out",
+        "doll_image": "images/character-dolls/frankie-stein/schools-out.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "School’s Out",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-schools-out",
+        "doll_image": "images/character-dolls/lagoona-blue/schools-out.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "School’s Out",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-schools-out",
+        "doll_image": "images/character-dolls/draculaura/schools-out.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "School’s Out",
+        "character_id": "clawd-wolf",
+        "doll_id": "clawd-wolf-schools-out",
+        "doll_image": "images/character-dolls/clawd-wolf/schools-out.png"
+      }
+    ]
+  },
+  {
+    "line_id": "dawn-of-the-dance",
+    "line_name": "Dawn of the Dance",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dawn of the Dance",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-dawn-of-the-dance",
+        "doll_image": "images/character-dolls/clawdeen-wolf/dawn-of-the-dance.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dawn of the Dance",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-dawn-of-the-dance",
+        "doll_image": "images/character-dolls/draculaura/dawn-of-the-dance.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dawn of the Dance",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-dawn-of-the-dance",
+        "doll_image": "images/character-dolls/frankie-stein/dawn-of-the-dance.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dawn of the Dance",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-dawn-of-the-dance",
+        "doll_image": "images/character-dolls/ghoulia-yelps/dawn-of-the-dance.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dawn of the Dance",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-dawn-of-the-dance",
+        "doll_image": "images/character-dolls/lagoona-blue/dawn-of-the-dance.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dawn of the Dance",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-dawn-of-the-dance",
+        "doll_image": "images/character-dolls/cleo-de-nile/dawn-of-the-dance.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dawn of the Dance",
+        "character_id": "deuce-gorgon",
+        "doll_id": "deuce-gorgon-dawn-of-the-dance",
+        "doll_image": "images/character-dolls/deuce-gorgon/dawn-of-the-dance.png"
+      }
+    ]
+  },
+  {
+    "line_id": "gloom-beach",
+    "line_name": "Gloom Beach",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Gloom Beach",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-gloom-beach",
+        "doll_image": "images/character-dolls/clawdeen-wolf/gloom-beach.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Gloom Beach",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-gloom-beach",
+        "doll_image": "images/character-dolls/draculaura/gloom-beach.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Gloom Beach",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-gloom-beach",
+        "doll_image": "images/character-dolls/frankie-stein/gloom-beach.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Gloom Beach",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-gloom-beach",
+        "doll_image": "images/character-dolls/cleo-de-nile/gloom-beach.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Gloom Beach",
+        "character_id": "jackson-jekyll",
+        "doll_id": "jackson-jekyll-gloom-beach",
+        "doll_image": "images/character-dolls/jackson-jekyll/gloom-beach.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Gloom Beach",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-gloom-beach",
+        "doll_image": "images/character-dolls/ghoulia-yelps/gloom-beach.png"
+      }
+    ]
+  },
+  {
+    "line_id": "dead-tired",
+    "line_name": "Dead Tired",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dead Tired",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-dead-tired",
+        "doll_image": "images/character-dolls/frankie-stein/dead-tired.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dead Tired",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-dead-tired",
+        "doll_image": "images/character-dolls/cleo-de-nile/dead-tired.png"
+      },
+      {
+        "spec": "Wave 1",
+        "spec_id": "wave1",
+        "full_line_name": "Dead Tired - Wave 1",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-dead-tired-wave1",
+        "doll_image": "images/character-dolls/draculaura/dead-tired-wave1.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dead Tired",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-dead-tired",
+        "doll_image": "images/character-dolls/ghoulia-yelps/dead-tired.png"
+      },
+      {
+        "spec": "Wave 1",
+        "spec_id": "wave1",
+        "full_line_name": "Dead Tired - Wave 1",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-dead-tired-wave1",
+        "doll_image": "images/character-dolls/lagoona-blue/dead-tired-wave1.png"
+      },
+      {
+        "spec": "Wave 1",
+        "spec_id": "wave1",
+        "full_line_name": "Dead Tired - Wave 1",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-dead-tired-wave1",
+        "doll_image": "images/character-dolls/clawdeen-wolf/dead-tired-wave1.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dead Tired",
+        "character_id": "abbey-bominable",
+        "doll_id": "abbey-bominable-dead-tired",
+        "doll_image": "images/character-dolls/abbey-bominable/dead-tired.png"
+      },
+      {
+        "spec": "Wave 2",
+        "spec_id": "wave2",
+        "full_line_name": "Dead Tired - Wave 2",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-dead-tired-wave2",
+        "doll_image": "images/character-dolls/draculaura/dead-tired-wave2.png"
+      },
+      {
+        "spec": "Wave 2",
+        "spec_id": "wave2",
+        "full_line_name": "Dead Tired - Wave 2",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-dead-tired-wave2",
+        "doll_image": "images/character-dolls/clawdeen-wolf/dead-tired-wave2.png"
+      },
+      {
+        "spec": "Wave 2",
+        "spec_id": "wave2",
+        "full_line_name": "Dead Tired - Wave 2",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-dead-tired-wave2",
+        "doll_image": "images/character-dolls/lagoona-blue/dead-tired-wave2.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dead Tired",
+        "character_id": "robecca-steam",
+        "doll_id": "robecca-steam-dead-tired",
+        "doll_image": "images/character-dolls/robecca-steam/dead-tired.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dead Tired",
+        "character_id": "spectra-vondergeist",
+        "doll_id": "spectra-vondergeist-dead-tired",
+        "doll_image": "images/character-dolls/spectra-vondergeist/dead-tired.png"
+      }
+    ]
+  },
+  {
+    "line_id": "classroom",
+    "line_name": "Classroom",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Classroom",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-classroom",
+        "doll_image": "images/character-dolls/frankie-stein/classroom.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Classroom",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-classroom",
+        "doll_image": "images/character-dolls/lagoona-blue/classroom.png"
+      },
+      {
+        "spec": "Wave 1",
+        "spec_id": "wave1",
+        "full_line_name": "Classroom - Wave 1",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-classroom-wave1",
+        "doll_image": "images/character-dolls/ghoulia-yelps/classroom-wave1.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Classroom",
+        "character_id": "abbey-bominable",
+        "doll_id": "abbey-bominable-classroom",
+        "doll_image": "images/character-dolls/abbey-bominable/classroom.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Classroom",
+        "character_id": "heath-burns",
+        "doll_id": "heath-burns-classroom",
+        "doll_image": "images/character-dolls/heath-burns/classroom.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Classroom",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-classroom",
+        "doll_image": "images/character-dolls/cleo-de-nile/classroom.png"
+      },
+      {
+        "spec": "Wave 2",
+        "spec_id": "wave2",
+        "full_line_name": "Classroom - Wave 2",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-classroom-wave2",
+        "doll_image": "images/character-dolls/ghoulia-yelps/classroom-wave2.png"
+      }
+    ]
+  },
+  {
+    "line_id": "sweet-1600",
+    "line_name": "Sweet 1600",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Sweet 1600",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-sweet-1600",
+        "doll_image": "images/character-dolls/draculaura/sweet-1600.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Sweet 1600",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-sweet-1600",
+        "doll_image": "images/character-dolls/frankie-stein/sweet-1600.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Sweet 1600",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-sweet-1600",
+        "doll_image": "images/character-dolls/clawdeen-wolf/sweet-1600.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Sweet 1600",
+        "character_id": "clawd-wolf",
+        "doll_id": "clawd-wolf-sweet-1600",
+        "doll_image": "images/character-dolls/clawd-wolf/sweet-1600.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Sweet 1600",
+        "character_id": "ca-cupid",
+        "doll_id": "ca-cupid-sweet-1600",
+        "doll_image": "images/character-dolls/ca-cupid/sweet-1600.png"
+      }
+    ]
+  },
+  {
+    "line_id": "killer-style",
+    "line_name": "Killer Style",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Killer Style",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-killer-style",
+        "doll_image": "images/character-dolls/draculaura/killer-style.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Killer Style",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-killer-style",
+        "doll_image": "images/character-dolls/frankie-stein/killer-style.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Killer Style",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-killer-style",
+        "doll_image": "images/character-dolls/clawdeen-wolf/killer-style.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Killer Style",
+        "character_id": "operetta",
+        "doll_id": "operetta-killer-style",
+        "doll_image": "images/character-dolls/operetta/killer-style.png"
+      }
+    ]
+  },
+  {
+    "line_id": "fearleading",
+    "line_name": "Fearleading",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Fearleading",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-fearleading",
+        "doll_image": "images/character-dolls/draculaura/fearleading.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Fearleading",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-fearleading",
+        "doll_image": "images/character-dolls/cleo-de-nile/fearleading.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Fearleading",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-fearleading",
+        "doll_image": "images/character-dolls/ghoulia-yelps/fearleading.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Fearleading",
+        "character_id": "toralei-stripe",
+        "doll_id": "toralei-stripe-fearleading",
+        "doll_image": "images/character-dolls/toralei-stripe/fearleading.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Fearleading",
+        "character_id": "meowlody",
+        "doll_id": "meowlody-fearleading",
+        "doll_image": "images/character-dolls/meowlody/fearleading.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Fearleading",
+        "character_id": "purrsephone",
+        "doll_id": "purrsephone-fearleading",
+        "doll_image": "images/character-dolls/purrsephone/fearleading.png"
+      }
+    ]
+  },
+  {
+    "line_id": "roller-maze",
+    "line_name": "Roller Maze",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Roller Maze",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-roller-maze",
+        "doll_image": "images/character-dolls/frankie-stein/roller-maze.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Roller Maze",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-roller-maze",
+        "doll_image": "images/character-dolls/lagoona-blue/roller-maze.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Roller Maze",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-roller-maze",
+        "doll_image": "images/character-dolls/clawdeen-wolf/roller-maze.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Roller Maze",
+        "character_id": "operetta",
+        "doll_id": "operetta-roller-maze",
+        "doll_image": "images/character-dolls/operetta/roller-maze.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Roller Maze",
+        "character_id": "abbey-bominable",
+        "doll_id": "abbey-bominable-roller-maze",
+        "doll_image": "images/character-dolls/abbey-bominable/roller-maze.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Roller Maze",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-roller-maze",
+        "doll_image": "images/character-dolls/ghoulia-yelps/roller-maze.png"
+      }
+    ]
+  },
+  {
+    "line_id": "dot-dead-gorgeous",
+    "line_name": "Dot Dead Gorgeous",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dot Dead Gorgeous",
+        "character_id": "operetta",
+        "doll_id": "operetta-dot-dead-gorgeous",
+        "doll_image": "images/character-dolls/operetta/dot-dead-gorgeous.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dot Dead Gorgeous",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-dot-dead-gorgeous",
+        "doll_image": "images/character-dolls/lagoona-blue/dot-dead-gorgeous.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dot Dead Gorgeous",
+        "character_id": "spectra-vondergeist",
+        "doll_id": "spectra-vondergeist-dot-dead-gorgeous",
+        "doll_image": "images/character-dolls/spectra-vondergeist/dot-dead-gorgeous.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dot Dead Gorgeous",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-dot-dead-gorgeous",
+        "doll_image": "images/character-dolls/draculaura/dot-dead-gorgeous.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dot Dead Gorgeous",
+        "character_id": "abbey-bominable",
+        "doll_id": "abbey-bominable-dot-dead-gorgeous",
+        "doll_image": "images/character-dolls/abbey-bominable/dot-dead-gorgeous.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dot Dead Gorgeous",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-dot-dead-gorgeous",
+        "doll_image": "images/character-dolls/ghoulia-yelps/dot-dead-gorgeous.png"
+      }
+    ]
+  },
+  {
+    "line_id": "skull-shores",
+    "line_name": "Skull Shores",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Skull Shores",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-skull-shores",
+        "doll_image": "images/character-dolls/frankie-stein/skull-shores.png"
+      },
+      {
+        "spec": "Black & White",
+        "spec_id": "b&w",
+        "full_line_name": "Skull Shores - Black & White",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-skull-shores-b&w",
+        "doll_image": "images/character-dolls/frankie-stein/skull-shores-b&w.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Skull Shores",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-skull-shores",
+        "doll_image": "images/character-dolls/lagoona-blue/skull-shores.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Skull Shores",
+        "character_id": "gillington-webber",
+        "doll_id": "gillington-webber-skull-shores",
+        "doll_image": "images/character-dolls/gillington-webber/skull-shores.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Skull Shores",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-skull-shores",
+        "doll_image": "images/character-dolls/ghoulia-yelps/skull-shores.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Skull Shores",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-skull-shores",
+        "doll_image": "images/character-dolls/draculaura/skull-shores.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Skull Shores",
+        "character_id": "abbey-bominable",
+        "doll_id": "abbey-bominable-skull-shores",
+        "doll_image": "images/character-dolls/abbey-bominable/skull-shores.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Skull Shores",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-skull-shores",
+        "doll_image": "images/character-dolls/clawdeen-wolf/skull-shores.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Skull Shores",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-skull-shores",
+        "doll_image": "images/character-dolls/cleo-de-nile/skull-shores.png"
+      }
+    ]
+  },
+  {
+    "line_id": "ghouls-rule",
+    "line_name": "Ghouls Rule",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghouls Rule",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-ghouls-rule",
+        "doll_image": "images/character-dolls/draculaura/ghouls-rule.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghouls Rule",
+        "character_id": "abbey-bominable",
+        "doll_id": "abbey-bominable-ghouls-rule",
+        "doll_image": "images/character-dolls/abbey-bominable/ghouls-rule.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghouls Rule",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-ghouls-rule",
+        "doll_image": "images/character-dolls/clawdeen-wolf/ghouls-rule.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghouls Rule",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-ghouls-rule",
+        "doll_image": "images/character-dolls/cleo-de-nile/ghouls-rule.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghouls Rule",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-ghouls-rule",
+        "doll_image": "images/character-dolls/frankie-stein/ghouls-rule.png"
+      }
+    ]
+  },
+  {
+    "line_id": "scaris-city-of-frights",
+    "line_name": "Scaris: City of Frights",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaris: City of Frights",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-scaris-city-of-frights",
+        "doll_image": "images/character-dolls/clawdeen-wolf/scaris-city-of-frights.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaris: City of Frights",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-scaris-city-of-frights",
+        "doll_image": "images/character-dolls/frankie-stein/scaris-city-of-frights.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaris: City of Frights",
+        "character_id": "jinafire-long",
+        "doll_id": "jinafire-long-scaris-city-of-frights",
+        "doll_image": "images/character-dolls/jinafire-long/scaris-city-of-frights.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaris: City of Frights",
+        "character_id": "skelita-calaveras",
+        "doll_id": "skelita-calaveras-scaris-city-of-frights",
+        "doll_image": "images/character-dolls/skelita-calaveras/scaris-city-of-frights.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaris: City of Frights",
+        "character_id": "rochelle-goyle",
+        "doll_id": "rochelle-goyle-scaris-city-of-frights",
+        "doll_image": "images/character-dolls/rochelle-goyle/scaris-city-of-frights.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaris: City of Frights",
+        "character_id": "catrine-demew",
+        "doll_id": "catrine-demew-scaris-city-of-frights",
+        "doll_image": "images/character-dolls/catrine-demew/scaris-city-of-frights.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaris: City of Frights",
+        "character_id": "deuce-gorgon",
+        "doll_id": "deuce-gorgon-scaris-city-of-frights",
+        "doll_image": "images/character-dolls/deuce-gorgon/scaris-city-of-frights.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaris: City of Frights",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-scaris-city-of-frights",
+        "doll_image": "images/character-dolls/draculaura/scaris-city-of-frights.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaris: City of Frights",
+        "character_id": "abbey-bominable",
+        "doll_id": "abbey-bominable-scaris-city-of-frights",
+        "doll_image": "images/character-dolls/abbey-bominable/scaris-city-of-frights.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaris: City of Frights",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-scaris-city-of-frights",
+        "doll_image": "images/character-dolls/ghoulia-yelps/scaris-city-of-frights.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaris: City of Frights",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-scaris-city-of-frights",
+        "doll_image": "images/character-dolls/lagoona-blue/scaris-city-of-frights.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaris: City of Frights",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-scaris-city-of-frights",
+        "doll_image": "images/character-dolls/cleo-de-nile/scaris-city-of-frights.png"
+      }
+    ]
+  },
+  {
+    "line_id": "13-wishes",
+    "line_name": "13 Wishes",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "13 Wishes",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-13-wishes",
+        "doll_image": "images/character-dolls/frankie-stein/13-wishes.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "13 Wishes",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-13-wishes",
+        "doll_image": "images/character-dolls/draculaura/13-wishes.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "13 Wishes",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-13-wishes",
+        "doll_image": "images/character-dolls/clawdeen-wolf/13-wishes.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "13 Wishes",
+        "character_id": "abbey-bominable",
+        "doll_id": "abbey-bominable-13-wishes",
+        "doll_image": "images/character-dolls/abbey-bominable/13-wishes.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "13 Wishes",
+        "character_id": "howleen-wolf",
+        "doll_id": "howleen-wolf-13-wishes",
+        "doll_image": "images/character-dolls/howleen-wolf/13-wishes.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "13 Wishes",
+        "character_id": "twyla-boogeyman",
+        "doll_id": "twyla-boogeyman-13-wishes",
+        "doll_image": "images/character-dolls/twyla-boogeyman/13-wishes.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "13 Wishes",
+        "character_id": "gigi-grant",
+        "doll_id": "gigi-grant-13-wishes",
+        "doll_image": "images/character-dolls/gigi-grant/13-wishes.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "13 Wishes",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-13-wishes",
+        "doll_image": "images/character-dolls/lagoona-blue/13-wishes.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "13 Wishes",
+        "character_id": "spectra-vondergeist",
+        "doll_id": "spectra-vondergeist-13-wishes",
+        "doll_image": "images/character-dolls/spectra-vondergeist/13-wishes.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "13 Wishes",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-13-wishes",
+        "doll_image": "images/character-dolls/cleo-de-nile/13-wishes.png"
+      }
+    ]
+  },
+  {
+    "line_id": "dance-class",
+    "line_name": "Dance Class",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dance Class",
+        "character_id": "howleen-wolf",
+        "doll_id": "howleen-wolf-dance-class",
+        "doll_image": "images/character-dolls/howleen-wolf/dance-class.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dance Class",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-dance-class",
+        "doll_image": "images/character-dolls/lagoona-blue/dance-class.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dance Class",
+        "character_id": "operetta",
+        "doll_id": "operetta-dance-class",
+        "doll_image": "images/character-dolls/operetta/dance-class.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dance Class",
+        "character_id": "robecca-steam",
+        "doll_id": "robecca-steam-dance-class",
+        "doll_image": "images/character-dolls/robecca-steam/dance-class.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dance Class",
+        "character_id": "gillington-webber",
+        "doll_id": "gillington-webber-dance-class",
+        "doll_image": "images/character-dolls/gillington-webber/dance-class.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Dance Class",
+        "character_id": "rochelle-goyle",
+        "doll_id": "rochelle-goyle-dance-class",
+        "doll_image": "images/character-dolls/rochelle-goyle/dance-class.png"
+      }
+    ]
+  },
+  {
+    "line_id": "ghouls-alive",
+    "line_name": "Ghoul's Alive",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul's Alive",
+        "character_id": "spectra-vondergeist",
+        "doll_id": "spectra-vondergeist-ghouls-alive",
+        "doll_image": "images/character-dolls/spectra-vondergeist/ghouls-alive.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul's Alive",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-ghouls-alive",
+        "doll_image": "images/character-dolls/clawdeen-wolf/ghouls-alive.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul's Alive",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-ghouls-alive",
+        "doll_image": "images/character-dolls/frankie-stein/ghouls-alive.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul's Alive",
+        "character_id": "toralei-stripe",
+        "doll_id": "toralei-stripe-ghouls-alive",
+        "doll_image": "images/character-dolls/toralei-stripe/ghouls-alive.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul's Alive",
+        "character_id": "deuce-gorgon",
+        "doll_id": "deuce-gorgon-ghouls-alive",
+        "doll_image": "images/character-dolls/deuce-gorgon/ghouls-alive.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul's Alive",
+        "character_id": "robecca-steam",
+        "doll_id": "robecca-steam-ghouls-alive",
+        "doll_image": "images/character-dolls/robecca-steam/ghouls-alive.png"
+      }
+    ]
+  },
+  {
+    "line_id": "i-heart-fashion",
+    "line_name": "I Heart Fashion",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "I Heart Fashion",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-i-heart-fashion",
+        "doll_image": "images/character-dolls/frankie-stein/i-heart-fashion.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "I Heart Fashion",
+        "character_id": "abbey-bominable",
+        "doll_id": "abbey-bominable-i-heart-fashion",
+        "doll_image": "images/character-dolls/abbey-bominable/i-heart-fashion.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "I Heart Fashion",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-i-heart-fashion",
+        "doll_image": "images/character-dolls/clawdeen-wolf/i-heart-fashion.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "I Heart Fashion",
+        "character_id": "scarah-screams",
+        "doll_id": "scarah-screams-i-heart-fashion",
+        "doll_image": "images/character-dolls/scarah-screams/i-heart-fashion.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "I Heart Fashion",
+        "character_id": "wydowna-spider",
+        "doll_id": "wydowna-spider-i-heart-fashion",
+        "doll_image": "images/character-dolls/wydowna-spider/i-heart-fashion.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "I Heart Fashion",
+        "character_id": "venus-mcflytrap",
+        "doll_id": "venus-mcflytrap-i-heart-fashion",
+        "doll_image": "images/character-dolls/venus-mcflytrap/i-heart-fashion.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "I Heart Fashion",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-i-heart-fashion",
+        "doll_image": "images/character-dolls/cleo-de-nile/i-heart-fashion.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "I Heart Fashion",
+        "character_id": "iris-clops",
+        "doll_id": "iris-clops-i-heart-fashion",
+        "doll_image": "images/character-dolls/iris-clops/i-heart-fashion.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "I Heart Fashion",
+        "character_id": "djinni-grant",
+        "doll_id": "djinni-grant-i-heart-fashion",
+        "doll_image": "images/character-dolls/djinni-grant/i-heart-fashion.png"
+      }
+    ]
+  },
+  {
+    "line_id": "i-heart-shoes",
+    "line_name": "I Heart Shoes",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "I Heart Shoes",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-i-heart-shoes",
+        "doll_image": "images/character-dolls/cleo-de-nile/i-heart-shoes.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "I Heart Shoes",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-i-heart-shoes",
+        "doll_image": "images/character-dolls/draculaura/i-heart-shoes.png"
+      }
+    ]
+  },
+  {
+    "line_id": "scarily-ever-after",
+    "line_name": "Scarily Ever After",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scarily Ever After",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-scarily-ever-after",
+        "doll_image": "images/character-dolls/draculaura/scarily-ever-after.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scarily Ever After",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-scarily-ever-after",
+        "doll_image": "images/character-dolls/frankie-stein/scarily-ever-after.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scarily Ever After",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-scarily-ever-after",
+        "doll_image": "images/character-dolls/clawdeen-wolf/scarily-ever-after.png"
+      }
+    ]
+  },
+  {
+    "line_id": "art-class",
+    "line_name": "Art Class",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Art Class",
+        "character_id": "skelita-calaveras",
+        "doll_id": "skelita-calaveras-art-class",
+        "doll_image": "images/character-dolls/skelita-calaveras/art-class.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Art Class",
+        "character_id": "robecca-steam",
+        "doll_id": "robecca-steam-art-class",
+        "doll_image": "images/character-dolls/robecca-steam/art-class.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Art Class",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-art-class",
+        "doll_image": "images/character-dolls/draculaura/art-class.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Art Class",
+        "character_id": "abbey-bominable",
+        "doll_id": "abbey-bominable-art-class",
+        "doll_image": "images/character-dolls/abbey-bominable/art-class.png"
+      }
+    ]
+  },
+  {
+    "line_id": "ghouls-night-out",
+    "line_name": "Ghoul's Night Out",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul's Night Out",
+        "character_id": "venus-mcflytrap",
+        "doll_id": "venus-mcflytrap-ghouls-night-out",
+        "doll_image": "images/character-dolls/venus-mcflytrap/ghouls-night-out.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul's Night Out",
+        "character_id": "rochelle-goyle",
+        "doll_id": "rochelle-goyle-ghouls-night-out",
+        "doll_image": "images/character-dolls/rochelle-goyle/ghouls-night-out.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul's Night Out",
+        "character_id": "spectra-vondergeist",
+        "doll_id": "spectra-vondergeist-ghouls-night-out",
+        "doll_image": "images/character-dolls/spectra-vondergeist/ghouls-night-out.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul's Night Out",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-ghouls-night-out",
+        "doll_image": "images/character-dolls/ghoulia-yelps/ghouls-night-out.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul's Night Out",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-ghouls-night-out",
+        "doll_image": "images/character-dolls/clawdeen-wolf/ghouls-night-out.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul's Night Out",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-ghouls-night-out",
+        "doll_image": "images/character-dolls/lagoona-blue/ghouls-night-out.png"
+      }
+    ]
+  },
+  {
+    "line_id": "music-festival",
+    "line_name": "Music Festival",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Music Festival",
+        "character_id": "abbey-bominable",
+        "doll_id": "abbey-bominable-music-festival",
+        "doll_image": "images/character-dolls/abbey-bominable/music-festival.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Music Festival",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-music-festival",
+        "doll_image": "images/character-dolls/clawdeen-wolf/music-festival.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Music Festival",
+        "character_id": "venus-mcflytrap",
+        "doll_id": "venus-mcflytrap-music-festival",
+        "doll_image": "images/character-dolls/venus-mcflytrap/music-festival.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Music Festival",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-music-festival",
+        "doll_image": "images/character-dolls/draculaura/music-festival.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Music Festival",
+        "character_id": "clawd-wolf",
+        "doll_id": "clawd-wolf-music-festival",
+        "doll_image": "images/character-dolls/clawd-wolf/music-festival.png"
+      }
+    ]
+  },
+  {
+    "line_id": "picture-day",
+    "line_name": "Picture Day",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Picture Day",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-picture-day",
+        "doll_image": "images/character-dolls/draculaura/picture-day.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Picture Day",
+        "character_id": "spectra-vondergeist",
+        "doll_id": "spectra-vondergeist-picture-day",
+        "doll_image": "images/character-dolls/spectra-vondergeist/picture-day.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Picture Day",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-picture-day",
+        "doll_image": "images/character-dolls/cleo-de-nile/picture-day.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Picture Day",
+        "character_id": "abbey-bominable",
+        "doll_id": "abbey-bominable-picture-day",
+        "doll_image": "images/character-dolls/abbey-bominable/picture-day.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Picture Day",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-picture-day",
+        "doll_image": "images/character-dolls/frankie-stein/picture-day.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Picture Day",
+        "character_id": "operetta",
+        "doll_id": "operetta-picture-day",
+        "doll_image": "images/character-dolls/operetta/picture-day.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Picture Day",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-picture-day",
+        "doll_image": "images/character-dolls/lagoona-blue/picture-day.png"
+      }
+    ]
+  },
+  {
+    "line_id": "power-ghouls",
+    "line_name": "Power Ghouls",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Power Ghouls",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-power-ghouls",
+        "doll_image": "images/character-dolls/clawdeen-wolf/power-ghouls.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Power Ghouls",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-power-ghouls",
+        "doll_image": "images/character-dolls/frankie-stein/power-ghouls.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Power Ghouls",
+        "character_id": "spectra-vondergeist",
+        "doll_id": "spectra-vondergeist-power-ghouls",
+        "doll_image": "images/character-dolls/spectra-vondergeist/power-ghouls.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Power Ghouls",
+        "character_id": "toralei-stripe",
+        "doll_id": "toralei-stripe-power-ghouls",
+        "doll_image": "images/character-dolls/toralei-stripe/power-ghouls.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Power Ghouls",
+        "character_id": "wydowna-spider",
+        "doll_id": "wydowna-spider-power-ghouls",
+        "doll_image": "images/character-dolls/wydowna-spider/power-ghouls.png"
+      }
+    ]
+  },
+  {
+    "line_id": "swim-class",
+    "line_name": "Swim Class",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Swim Class",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-swim-class",
+        "doll_image": "images/character-dolls/draculaura/swim-class.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Swim Class",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-swim-class",
+        "doll_image": "images/character-dolls/lagoona-blue/swim-class.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Swim Class",
+        "character_id": "venus-mcflytrap",
+        "doll_id": "venus-mcflytrap-swim-class",
+        "doll_image": "images/character-dolls/venus-mcflytrap/swim-class.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Swim Class",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-swim-class",
+        "doll_image": "images/character-dolls/frankie-stein/swim-class.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Swim Class",
+        "character_id": "rochelle-goyle",
+        "doll_id": "rochelle-goyle-swim-class",
+        "doll_image": "images/character-dolls/rochelle-goyle/swim-class.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Swim Class",
+        "character_id": "holt-hyde",
+        "doll_id": "holt-hyde-swim-class",
+        "doll_image": "images/character-dolls/holt-hyde/swim-class.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Swim Class",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-swim-class",
+        "doll_image": "images/character-dolls/clawdeen-wolf/swim-class.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Swim Class",
+        "character_id": "jinafire-long",
+        "doll_id": "jinafire-long-swim-class",
+        "doll_image": "images/character-dolls/jinafire-long/swim-class.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Swim Class",
+        "character_id": "spectra-vondergeist",
+        "doll_id": "spectra-vondergeist-swim-class",
+        "doll_image": "images/character-dolls/spectra-vondergeist/swim-class.png"
+      }
+    ]
+  },
+  {
+    "line_id": "scaremester",
+    "line_name": "Scaremester",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaremester",
+        "character_id": "catrine-demew",
+        "doll_id": "catrine-demew-scaremester",
+        "doll_image": "images/character-dolls/catrine-demew/scaremester.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaremester",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-scaremester",
+        "doll_image": "images/character-dolls/clawdeen-wolf/scaremester.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaremester",
+        "character_id": "jinafire-long",
+        "doll_id": "jinafire-long-scaremester",
+        "doll_image": "images/character-dolls/jinafire-long/scaremester.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaremester",
+        "character_id": "catty-noir",
+        "doll_id": "catty-noir-scaremester",
+        "doll_image": "images/character-dolls/catty-noir/scaremester.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaremester",
+        "character_id": "gigi-grant",
+        "doll_id": "gigi-grant-scaremester",
+        "doll_image": "images/character-dolls/gigi-grant/scaremester.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaremester",
+        "character_id": "invisi-billy",
+        "doll_id": "invisi-billy-scaremester",
+        "doll_image": "images/character-dolls/invisi-billy/scaremester.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scaremester",
+        "character_id": "twyla-boogeyman",
+        "doll_id": "twyla-boogeyman-scaremester",
+        "doll_image": "images/character-dolls/twyla-boogeyman/scaremester.png"
+      }
+    ]
+  },
+  {
+    "line_id": "student-disembody-council",
+    "line_name": "Student Disembody Council",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Student Disembody Council",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-student-disembody-council",
+        "doll_image": "images/character-dolls/lagoona-blue/student-disembody-council.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Student Disembody Council",
+        "character_id": "sloman-mortavitch",
+        "doll_id": "sloman-mortavitch-student-disembody-council",
+        "doll_image": "images/character-dolls/sloman-mortavitch/student-disembody-council.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Student Disembody Council",
+        "character_id": "gilda-goldstag",
+        "doll_id": "gilda-goldstag-student-disembody-council",
+        "doll_image": "images/character-dolls/gilda-goldstag/student-disembody-council.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Student Disembody Council",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-student-disembody-council",
+        "doll_image": "images/character-dolls/cleo-de-nile/student-disembody-council.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Student Disembody Council",
+        "character_id": "scarah-screams",
+        "doll_id": "scarah-screams-student-disembody-council",
+        "doll_image": "images/character-dolls/scarah-screams/student-disembody-council.png"
+      }
+    ]
+  },
+  {
+    "line_id": "ghoul-spirit",
+    "line_name": "Ghoul Spirit",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul Spirit",
+        "character_id": "sloman-mortavitch",
+        "doll_id": "sloman-mortavitch-ghoul-spirit",
+        "doll_image": "images/character-dolls/sloman-mortavitch/ghoul-spirit.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul Spirit",
+        "character_id": "spectra-vondergeist",
+        "doll_id": "spectra-vondergeist-ghoul-spirit",
+        "doll_image": "images/character-dolls/spectra-vondergeist/ghoul-spirit.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul Spirit",
+        "character_id": "venus-mcflytrap",
+        "doll_id": "venus-mcflytrap-ghoul-spirit",
+        "doll_image": "images/character-dolls/venus-mcflytrap/ghoul-spirit.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul Spirit",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-ghoul-spirit",
+        "doll_image": "images/character-dolls/frankie-stein/ghoul-spirit.png"
+      }
+    ]
+  },
+  {
+    "line_id": "frights-camera-action",
+    "line_name": "Frights, Camera, Action!",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Frights, Camera, Action!",
+        "character_id": "clawdia-wolf",
+        "doll_id": "clawdia-wolf-frights-camera-action",
+        "doll_image": "images/character-dolls/clawdia-wolf/frights-camera-action.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Frights, Camera, Action!",
+        "character_id": "elissabat",
+        "doll_id": "elissabat-frights-camera-action",
+        "doll_image": "images/character-dolls/elissabat/frights-camera-action.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Frights, Camera, Action!",
+        "character_id": "honey-swamp",
+        "doll_id": "honey-swamp-frights-camera-action",
+        "doll_image": "images/character-dolls/honey-swamp/frights-camera-action.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Frights, Camera, Action!",
+        "character_id": "viperine-gorgon",
+        "doll_id": "viperine-gorgon-frights-camera-action",
+        "doll_image": "images/character-dolls/viperine-gorgon/frights-camera-action.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Frights, Camera, Action!",
+        "character_id": "operetta",
+        "doll_id": "operetta-frights-camera-action",
+        "doll_image": "images/character-dolls/operetta/frights-camera-action.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Frights, Camera, Action!",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-frights-camera-action",
+        "doll_image": "images/character-dolls/cleo-de-nile/frights-camera-action.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Frights, Camera, Action!",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-frights-camera-action",
+        "doll_image": "images/character-dolls/draculaura/frights-camera-action.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Frights, Camera, Action!",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-frights-camera-action",
+        "doll_image": "images/character-dolls/lagoona-blue/frights-camera-action.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Frights, Camera, Action!",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-frights-camera-action",
+        "doll_image": "images/character-dolls/clawdeen-wolf/frights-camera-action.png"
+      }
+    ]
+  },
+  {
+    "line_id": "coffin-bean",
+    "line_name": "Coffin Bean",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Coffin Bean",
+        "character_id": "abbey-bominable",
+        "doll_id": "abbey-bominable-coffin-bean",
+        "doll_image": "images/character-dolls/abbey-bominable/coffin-bean.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Coffin Bean",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-coffin-bean",
+        "doll_image": "images/character-dolls/frankie-stein/coffin-bean.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Coffin Bean",
+        "character_id": "toralei-stripe",
+        "doll_id": "toralei-stripe-coffin-bean",
+        "doll_image": "images/character-dolls/toralei-stripe/coffin-bean.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Coffin Bean",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-coffin-bean",
+        "doll_image": "images/character-dolls/clawdeen-wolf/coffin-bean.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Coffin Bean",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-coffin-bean",
+        "doll_image": "images/character-dolls/draculaura/coffin-bean.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Coffin Bean",
+        "character_id": "robecca-steam",
+        "doll_id": "robecca-steam-coffin-bean",
+        "doll_image": "images/character-dolls/robecca-steam/coffin-bean.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Coffin Bean",
+        "character_id": "twyla-boogeyman",
+        "doll_id": "twyla-boogeyman-coffin-bean",
+        "doll_image": "images/character-dolls/twyla-boogeyman/coffin-bean.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Coffin Bean",
+        "character_id": "venus-mcflytrap",
+        "doll_id": "venus-mcflytrap-coffin-bean",
+        "doll_image": "images/character-dolls/venus-mcflytrap/coffin-bean.png"
+      }
+    ]
+  },
+  {
+    "line_id": "creepateria",
+    "line_name": "Creepateria",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Creepateria",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-creepateria",
+        "doll_image": "images/character-dolls/cleo-de-nile/creepateria.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Creepateria",
+        "character_id": "howleen-wolf",
+        "doll_id": "howleen-wolf-creepateria",
+        "doll_image": "images/character-dolls/howleen-wolf/creepateria.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Creepateria",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-creepateria",
+        "doll_image": "images/character-dolls/draculaura/creepateria.png"
+      }
+    ]
+  },
+  {
+    "line_id": "freaky-field-trip",
+    "line_name": "Freaky Field Trip",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freaky Field Trip",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-freaky-field-trip",
+        "doll_image": "images/character-dolls/clawdeen-wolf/freaky-field-trip.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freaky Field Trip",
+        "character_id": "gigi-grant",
+        "doll_id": "gigi-grant-freaky-field-trip",
+        "doll_image": "images/character-dolls/gigi-grant/freaky-field-trip.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freaky Field Trip",
+        "character_id": "toralei-stripe",
+        "doll_id": "toralei-stripe-freaky-field-trip",
+        "doll_image": "images/character-dolls/toralei-stripe/freaky-field-trip.png"
+      }
+    ]
+  },
+  {
+    "line_id": "freaky-fusion",
+    "line_name": "Freaky Fusion",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freaky Fusion",
+        "character_id": "clawvenus",
+        "doll_id": "clawvenus-freaky-fusion",
+        "doll_image": "images/character-dolls/clawvenus/freaky-fusion.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freaky Fusion",
+        "character_id": "dracubecca",
+        "doll_id": "dracubecca-freaky-fusion",
+        "doll_image": "images/character-dolls/dracubecca/freaky-fusion.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freaky Fusion",
+        "character_id": "lagoonafire",
+        "doll_id": "lagoonafire-freaky-fusion",
+        "doll_image": "images/character-dolls/lagoonafire/freaky-fusion.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freaky Fusion",
+        "character_id": "cleolei",
+        "doll_id": "cleolei-freaky-fusion",
+        "doll_image": "images/character-dolls/cleolei/freaky-fusion.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freaky Fusion",
+        "character_id": "neighthan-rot",
+        "doll_id": "neighthan-rot-freaky-fusion",
+        "doll_image": "images/character-dolls/neighthan-rot/freaky-fusion.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freaky Fusion",
+        "character_id": "avea-trotter",
+        "doll_id": "avea-trotter-freaky-fusion",
+        "doll_image": "images/character-dolls/avea-trotter/freaky-fusion.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freaky Fusion",
+        "character_id": "batsy-claro",
+        "doll_id": "batsy-claro-freaky-fusion",
+        "doll_image": "images/character-dolls/batsy-claro/freaky-fusion.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freaky Fusion",
+        "character_id": "bonita-femur",
+        "doll_id": "bonita-femur-freaky-fusion",
+        "doll_image": "images/character-dolls/bonita-femur/freaky-fusion.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freaky Fusion",
+        "character_id": "sirena-von-boo",
+        "doll_id": "sirena-von-boo-freaky-fusion",
+        "doll_image": "images/character-dolls/sirena-von-boo/freaky-fusion.png"
+      },
+      {
+        "spec": "Fusion Inspired",
+        "spec_id": "fusion-inspired",
+        "full_line_name": "Freaky Fusion - Fusion Inspired",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-freaky-fusion-fusion-inspired",
+        "doll_image": "images/character-dolls/frankie-stein/freaky-fusion-fusion-inspired.png"
+      },
+      {
+        "spec": "Recharge Chamber",
+        "spec_id": "recharge-chamber",
+        "full_line_name": "Freaky Fusion - Recharge Chamber",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-freaky-fusion-recharge-chamber",
+        "doll_image": "images/character-dolls/frankie-stein/freaky-fusion-recharge-chamber.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freaky Fusion",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-freaky-fusion",
+        "doll_image": "images/character-dolls/ghoulia-yelps/freaky-fusion.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freaky Fusion",
+        "character_id": "operetta",
+        "doll_id": "operetta-freaky-fusion",
+        "doll_image": "images/character-dolls/operetta/freaky-fusion.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freaky Fusion",
+        "character_id": "scarah-screams",
+        "doll_id": "scarah-screams-freaky-fusion",
+        "doll_image": "images/character-dolls/scarah-screams/freaky-fusion.png"
+      },
+      {
+        "spec": "Save Frankie!",
+        "spec_id": "save-frankie",
+        "full_line_name": "Freaky Fusion - Save Frankie!",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-freaky-fusion-save-frankie",
+        "doll_image": "images/character-dolls/clawdeen-wolf/freaky-fusion-save-frankie.png"
+      },
+      {
+        "spec": "Save Frankie!",
+        "spec_id": "save-frankie",
+        "full_line_name": "Freaky Fusion - Save Frankie!",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-freaky-fusion-save-frankie",
+        "doll_image": "images/character-dolls/draculaura/freaky-fusion-save-frankie.png"
+      },
+      {
+        "spec": "Save Frankie!",
+        "spec_id": "save-frankie",
+        "full_line_name": "Freaky Fusion - Save Frankie!",
+        "character_id": "jackson-jekyll",
+        "doll_id": "jackson-jekyll-freaky-fusion-save-frankie",
+        "doll_image": "images/character-dolls/jackson-jekyll/freaky-fusion-save-frankie.png"
+      }
+    ]
+  },
+  {
+    "line_id": "geek-shriek",
+    "line_name": "Geek Shriek",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Geek Shriek",
+        "character_id": "abbey-bominable",
+        "doll_id": "abbey-bominable-geek-shriek",
+        "doll_image": "images/character-dolls/abbey-bominable/geek-shriek.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Geek Shriek",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-geek-shriek",
+        "doll_image": "images/character-dolls/frankie-stein/geek-shriek.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Geek Shriek",
+        "character_id": "howleen-wolf",
+        "doll_id": "howleen-wolf-geek-shriek",
+        "doll_image": "images/character-dolls/howleen-wolf/geek-shriek.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Geek Shriek",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-geek-shriek",
+        "doll_image": "images/character-dolls/ghoulia-yelps/geek-shriek.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Geek Shriek",
+        "character_id": "gigi-grant",
+        "doll_id": "gigi-grant-geek-shriek",
+        "doll_image": "images/character-dolls/gigi-grant/geek-shriek.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Geek Shriek",
+        "character_id": "catty-noir",
+        "doll_id": "catty-noir-geek-shriek",
+        "doll_image": "images/character-dolls/catty-noir/geek-shriek.png"
+      }
+    ]
+  },
+  {
+    "line_id": "ghoul-sports",
+    "line_name": "Ghoul Sports",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul Sports",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-ghoul-sports",
+        "doll_image": "images/character-dolls/clawdeen-wolf/ghoul-sports.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul Sports",
+        "character_id": "spectra-vondergeist",
+        "doll_id": "spectra-vondergeist-ghoul-sports",
+        "doll_image": "images/character-dolls/spectra-vondergeist/ghoul-sports.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul Sports",
+        "character_id": "toralei-stripe",
+        "doll_id": "toralei-stripe-ghoul-sports",
+        "doll_image": "images/character-dolls/toralei-stripe/ghoul-sports.png"
+      }
+    ]
+  },
+  {
+    "line_id": "sweet-screams",
+    "line_name": "Sweet Screams",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Sweet Screams",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-sweet-screams",
+        "doll_image": "images/character-dolls/draculaura/sweet-screams.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Sweet Screams",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-sweet-screams",
+        "doll_image": "images/character-dolls/frankie-stein/sweet-screams.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Sweet Screams",
+        "character_id": "abbey-bominable",
+        "doll_id": "abbey-bominable-sweet-screams",
+        "doll_image": "images/character-dolls/abbey-bominable/sweet-screams.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Sweet Screams",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-sweet-screams",
+        "doll_image": "images/character-dolls/ghoulia-yelps/sweet-screams.png"
+      }
+    ]
+  },
+  {
+    "line_id": "zombie-shake",
+    "line_name": "Zombie Shake",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Zombie Shake",
+        "character_id": "venus-mcflytrap",
+        "doll_id": "venus-mcflytrap-zombie-shake",
+        "doll_image": "images/character-dolls/venus-mcflytrap/zombie-shake.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Zombie Shake",
+        "character_id": "rochelle-goyle",
+        "doll_id": "rochelle-goyle-zombie-shake",
+        "doll_image": "images/character-dolls/rochelle-goyle/zombie-shake.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Zombie Shake",
+        "character_id": "meowlody",
+        "doll_id": "meowlody-zombie-shake",
+        "doll_image": "images/character-dolls/meowlody/zombie-shake.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Zombie Shake",
+        "character_id": "purrsephone",
+        "doll_id": "purrsephone-zombie-shake",
+        "doll_image": "images/character-dolls/purrsephone/zombie-shake.png"
+      }
+    ]
+  },
+  {
+    "line_id": "picnic-casket",
+    "line_name": "Picnic Casket",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Picnic Casket",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-picnic-casket",
+        "doll_image": "images/character-dolls/frankie-stein/picnic-casket.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Picnic Casket",
+        "character_id": "jackson-jekyll",
+        "doll_id": "jackson-jekyll-picnic-casket",
+        "doll_image": "images/character-dolls/jackson-jekyll/picnic-casket.png"
+      }
+    ]
+  },
+  {
+    "line_id": "manster",
+    "line_name": "Manster",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Manster",
+        "character_id": "deuce-gorgon",
+        "doll_id": "deuce-gorgon-manster",
+        "doll_image": "images/character-dolls/deuce-gorgon/manster.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Manster",
+        "character_id": "gillington-webber",
+        "doll_id": "gillington-webber-manster",
+        "doll_image": "images/character-dolls/gillington-webber/manster.png"
+      }
+    ]
+  },
+  {
+    "line_id": "ghoul-chat",
+    "line_name": "Ghoul Chat",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul Chat",
+        "character_id": "rochelle-goyle",
+        "doll_id": "rochelle-goyle-ghoul-chat",
+        "doll_image": "images/character-dolls/rochelle-goyle/ghoul-chat.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul Chat",
+        "character_id": "catrine-demew",
+        "doll_id": "catrine-demew-ghoul-chat",
+        "doll_image": "images/character-dolls/catrine-demew/ghoul-chat.png"
+      }
+    ]
+  },
+  {
+    "line_id": "a-pack-of-trouble",
+    "line_name": "A Pack of Trouble",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "A Pack of Trouble",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-a-pack-of-trouble",
+        "doll_image": "images/character-dolls/clawdeen-wolf/a-pack-of-trouble.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "A Pack of Trouble",
+        "character_id": "clawd-wolf",
+        "doll_id": "clawd-wolf-a-pack-of-trouble",
+        "doll_image": "images/character-dolls/clawd-wolf/a-pack-of-trouble.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "A Pack of Trouble",
+        "character_id": "howleen-wolf",
+        "doll_id": "howleen-wolf-a-pack-of-trouble",
+        "doll_image": "images/character-dolls/howleen-wolf/a-pack-of-trouble.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "A Pack of Trouble",
+        "character_id": "clawdia-wolf",
+        "doll_id": "clawdia-wolf-a-pack-of-trouble",
+        "doll_image": "images/character-dolls/clawdia-wolf/a-pack-of-trouble.png"
+      }
+    ]
+  },
+  {
+    "line_id": "boo-york-boo-york",
+    "line_name": "Boo York, Boo York",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Boo York, Boo York",
+        "character_id": "catty-noir",
+        "doll_id": "catty-noir-boo-york-boo-york",
+        "doll_image": "images/character-dolls/catty-noir/boo-york-boo-york.png"
+      },
+      {
+        "spec": "Out-Of-Tombers",
+        "spec_id": "out-of-tombers",
+        "full_line_name": "Boo York, Boo York - Out-Of-Tombers",
+        "character_id": "catty-noir",
+        "doll_id": "catty-noir-boo-york-boo-york-out-of-tombers",
+        "doll_image": "images/character-dolls/catty-noir/boo-york-boo-york-out-of-tombers.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Boo York, Boo York",
+        "character_id": "nefera-de-nile",
+        "doll_id": "nefera-de-nile-boo-york-boo-york",
+        "doll_image": "images/character-dolls/nefera-de-nile/boo-york-boo-york.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Boo York, Boo York",
+        "character_id": "elle-eedee",
+        "doll_id": "elle-eedee-boo-york-boo-york",
+        "doll_image": "images/character-dolls/elle-eedee/boo-york-boo-york.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Boo York, Boo York",
+        "character_id": "luna-mothews",
+        "doll_id": "luna-mothews-boo-york-boo-york",
+        "doll_image": "images/character-dolls/luna-mothews/boo-york-boo-york.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Boo York, Boo York",
+        "character_id": "mouscedes-king",
+        "doll_id": "mouscedes-king-boo-york-boo-york",
+        "doll_image": "images/character-dolls/mouscedes-king/boo-york-boo-york.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Boo York, Boo York",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-boo-york-boo-york",
+        "doll_image": "images/character-dolls/clawdeen-wolf/boo-york-boo-york.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Boo York, Boo York",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-boo-york-boo-york",
+        "doll_image": "images/character-dolls/draculaura/boo-york-boo-york.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Boo York, Boo York",
+        "character_id": "operetta",
+        "doll_id": "operetta-boo-york-boo-york",
+        "doll_image": "images/character-dolls/operetta/boo-york-boo-york.png"
+      },
+      {
+        "spec": "City Ghouls",
+        "spec_id": "city-ghouls",
+        "full_line_name": "Boo York, Boo York - City Ghouls",
+        "character_id": "elle-eedee",
+        "doll_id": "elle-eedee-boo-york-boo-york-city-ghouls",
+        "doll_image": "images/character-dolls/elle-eedee/boo-york-boo-york-city-ghouls.png"
+      },
+      {
+        "spec": "City Ghouls",
+        "spec_id": "city-ghouls",
+        "full_line_name": "Boo York, Boo York - City Ghouls",
+        "character_id": "luna-mothews",
+        "doll_id": "luna-mothews-boo-york-boo-york-city-ghouls",
+        "doll_image": "images/character-dolls/luna-mothews/boo-york-boo-york-city-ghouls.png"
+      },
+      {
+        "spec": "City Ghouls",
+        "spec_id": "city-ghouls",
+        "full_line_name": "Boo York, Boo York - City Ghouls",
+        "character_id": "mouscedes-king",
+        "doll_id": "mouscedes-king-boo-york-boo-york-city-ghouls",
+        "doll_image": "images/character-dolls/mouscedes-king/boo-york-boo-york-city-ghouls.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Boo York, Boo York",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-boo-york-boo-york",
+        "doll_image": "images/character-dolls/cleo-de-nile/boo-york-boo-york.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Boo York, Boo York",
+        "character_id": "deuce-gorgon",
+        "doll_id": "deuce-gorgon-boo-york-boo-york",
+        "doll_image": "images/character-dolls/deuce-gorgon/boo-york-boo-york.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Boo York, Boo York",
+        "character_id": "astranova",
+        "doll_id": "astranova-boo-york-boo-york",
+        "doll_image": "images/character-dolls/astranova/boo-york-boo-york.png"
+      }
+    ]
+  },
+  {
+    "line_id": "fangtastic-fitness",
+    "line_name": "Fangtastic Fitness",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Fangtastic Fitness",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-fangtastic-fitness",
+        "doll_image": "images/character-dolls/lagoona-blue/fangtastic-fitness.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Fangtastic Fitness",
+        "character_id": "venus-mcflytrap",
+        "doll_id": "venus-mcflytrap-fangtastic-fitness",
+        "doll_image": "images/character-dolls/venus-mcflytrap/fangtastic-fitness.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Fangtastic Fitness",
+        "character_id": "catrine-demew",
+        "doll_id": "catrine-demew-fangtastic-fitness",
+        "doll_image": "images/character-dolls/catrine-demew/fangtastic-fitness.png"
+      }
+    ]
+  },
+  {
+    "line_id": "brand-boo-students",
+    "line_name": "Brand-Boo Students",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Brand-Boo Students",
+        "character_id": "batsy-claro",
+        "doll_id": "batsy-claro-brand-boo-students",
+        "doll_image": "images/character-dolls/batsy-claro/brand-boo-students.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Brand-Boo Students",
+        "character_id": "isi-dawndancer",
+        "doll_id": "isi-dawndancer-brand-boo-students",
+        "doll_image": "images/character-dolls/isi-dawndancer/brand-boo-students.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Brand-Boo Students",
+        "character_id": "kjersti-trollsøn",
+        "doll_id": "kjersti-trollsøn-brand-boo-students",
+        "doll_image": "images/character-dolls/kjersti-trollsøn/brand-boo-students.png"
+      }
+    ]
+  },
+  {
+    "line_id": "monster-exchange",
+    "line_name": "Monster Exchange",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Monster Exchange",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-monster-exchange",
+        "doll_image": "images/character-dolls/draculaura/monster-exchange.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Monster Exchange",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-monster-exchange",
+        "doll_image": "images/character-dolls/lagoona-blue/monster-exchange.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Monster Exchange",
+        "character_id": "lorna-mcnessie",
+        "doll_id": "lorna-mcnessie-monster-exchange",
+        "doll_image": "images/character-dolls/lorna-mcnessie/monster-exchange.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Monster Exchange",
+        "character_id": "marisol-coxi",
+        "doll_id": "marisol-coxi-monster-exchange",
+        "doll_image": "images/character-dolls/marisol-coxi/monster-exchange.png"
+      }
+    ]
+  },
+  {
+    "line_id": "monster-scaritage",
+    "line_name": "Monster Scaritage",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Monster Scaritage",
+        "character_id": "skelita-calaveras",
+        "doll_id": "skelita-calaveras-monster-scaritage",
+        "doll_image": "images/character-dolls/skelita-calaveras/monster-scaritage.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Monster Scaritage",
+        "character_id": "operetta",
+        "doll_id": "operetta-monster-scaritage",
+        "doll_image": "images/character-dolls/operetta/monster-scaritage.png"
+      }
+    ]
+  },
+  {
+    "line_id": "gore-geous-accessories",
+    "line_name": "Gore-geous Accessories",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Gore-geous Accessories",
+        "character_id": "robecca-steam",
+        "doll_id": "robecca-steam-gore-geous-accessories",
+        "doll_image": "images/character-dolls/robecca-steam/gore-geous-accessories.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Gore-geous Accessories",
+        "character_id": "honey-swamp",
+        "doll_id": "honey-swamp-gore-geous-accessories",
+        "doll_image": "images/character-dolls/honey-swamp/gore-geous-accessories.png"
+      }
+    ]
+  },
+  {
+    "line_id": "scarnival",
+    "line_name": "Scarnival",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scarnival",
+        "character_id": "clawd-wolf",
+        "doll_id": "clawd-wolf-scarnival",
+        "doll_image": "images/character-dolls/clawd-wolf/scarnival.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scarnival",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-scarnival",
+        "doll_image": "images/character-dolls/draculaura/scarnival.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scarnival",
+        "character_id": "skelita-calaveras",
+        "doll_id": "skelita-calaveras-scarnival",
+        "doll_image": "images/character-dolls/skelita-calaveras/scarnival.png"
+      }
+    ]
+  },
+  {
+    "line_id": "basic",
+    "line_name": "Basic",
+    "dolls": [
+      {
+        "spec": 2015,
+        "spec_id": 2015,
+        "full_line_name": "Basic - 2015",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-basic-2015",
+        "doll_image": "images/character-dolls/clawdeen-wolf/basic-2015.png"
+      },
+      {
+        "spec": 2015,
+        "spec_id": 2015,
+        "full_line_name": "Basic - 2015",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-basic-2015",
+        "doll_image": "images/character-dolls/draculaura/basic-2015.png"
+      },
+      {
+        "spec": 2015,
+        "spec_id": 2015,
+        "full_line_name": "Basic - 2015",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-basic-2015",
+        "doll_image": "images/character-dolls/frankie-stein/basic-2015.png"
+      },
+      {
+        "spec": 2015,
+        "spec_id": 2015,
+        "full_line_name": "Basic - 2015",
+        "character_id": "gigi-grant",
+        "doll_id": "gigi-grant-basic-2015",
+        "doll_image": "images/character-dolls/gigi-grant/basic-2015.png"
+      }
+    ]
+  },
+  {
+    "line_id": "fierce-rockers",
+    "line_name": "Fierce Rockers",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Fierce Rockers",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-fierce-rockers",
+        "doll_image": "images/character-dolls/clawdeen-wolf/fierce-rockers.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Fierce Rockers",
+        "character_id": "catty-noir",
+        "doll_id": "catty-noir-fierce-rockers",
+        "doll_image": "images/character-dolls/catty-noir/fierce-rockers.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Fierce Rockers",
+        "character_id": "jinafire-long",
+        "doll_id": "jinafire-long-fierce-rockers",
+        "doll_image": "images/character-dolls/jinafire-long/fierce-rockers.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Fierce Rockers",
+        "character_id": "toralei-stripe",
+        "doll_id": "toralei-stripe-fierce-rockers",
+        "doll_image": "images/character-dolls/toralei-stripe/fierce-rockers.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Fierce Rockers",
+        "character_id": "venus-mcflytrap",
+        "doll_id": "venus-mcflytrap-fierce-rockers",
+        "doll_image": "images/character-dolls/venus-mcflytrap/fierce-rockers.png"
+      }
+    ]
+  },
+  {
+    "line_id": "freak-du-chic",
+    "line_name": "Freak du Chic",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freak du Chic",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-freak-du-chic",
+        "doll_image": "images/character-dolls/clawdeen-wolf/freak-du-chic.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freak du Chic",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-freak-du-chic",
+        "doll_image": "images/character-dolls/frankie-stein/freak-du-chic.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freak du Chic",
+        "character_id": "gooliope-jellington",
+        "doll_id": "gooliope-jellington-freak-du-chic",
+        "doll_image": "images/character-dolls/gooliope-jellington/freak-du-chic.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freak du Chic",
+        "character_id": "jinafire-long",
+        "doll_id": "jinafire-long-freak-du-chic",
+        "doll_image": "images/character-dolls/jinafire-long/freak-du-chic.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freak du Chic",
+        "character_id": "rochelle-goyle",
+        "doll_id": "rochelle-goyle-freak-du-chic",
+        "doll_image": "images/character-dolls/rochelle-goyle/freak-du-chic.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freak du Chic",
+        "character_id": "toralei-stripe",
+        "doll_id": "toralei-stripe-freak-du-chic",
+        "doll_image": "images/character-dolls/toralei-stripe/freak-du-chic.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freak du Chic",
+        "character_id": "twyla-boogeyman",
+        "doll_id": "twyla-boogeyman-freak-du-chic",
+        "doll_image": "images/character-dolls/twyla-boogeyman/freak-du-chic.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Freak du Chic",
+        "character_id": "honey-swamp",
+        "doll_id": "honey-swamp-freak-du-chic",
+        "doll_image": "images/character-dolls/honey-swamp/freak-du-chic.png"
+      }
+    ]
+  },
+  {
+    "line_id": "gloom-n-bloom",
+    "line_name": "Gloom 'n Bloom",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Gloom 'n Bloom",
+        "character_id": "cleo-de-nile",
+        "doll_id": "cleo-de-nile-gloom-n-bloom",
+        "doll_image": "images/character-dolls/cleo-de-nile/gloom-n-bloom.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Gloom 'n Bloom",
+        "character_id": "catrine-demew",
+        "doll_id": "catrine-demew-gloom-n-bloom",
+        "doll_image": "images/character-dolls/catrine-demew/gloom-n-bloom.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Gloom 'n Bloom",
+        "character_id": "jane-boolittle",
+        "doll_id": "jane-boolittle-gloom-n-bloom",
+        "doll_image": "images/character-dolls/jane-boolittle/gloom-n-bloom.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Gloom 'n Bloom",
+        "character_id": "jinafire-long",
+        "doll_id": "jinafire-long-gloom-n-bloom",
+        "doll_image": "images/character-dolls/jinafire-long/gloom-n-bloom.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Gloom 'n Bloom",
+        "character_id": "venus-mcflytrap",
+        "doll_id": "venus-mcflytrap-gloom-n-bloom",
+        "doll_image": "images/character-dolls/venus-mcflytrap/gloom-n-bloom.png"
+      }
+    ]
+  },
+  {
+    "line_id": "ghoul-fair",
+    "line_name": "Ghoul Fair",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul Fair",
+        "character_id": "heath-burns",
+        "doll_id": "heath-burns-ghoul-fair",
+        "doll_image": "images/character-dolls/heath-burns/ghoul-fair.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul Fair",
+        "character_id": "howleen-wolf",
+        "doll_id": "howleen-wolf-ghoul-fair",
+        "doll_image": "images/character-dolls/howleen-wolf/ghoul-fair.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul Fair",
+        "character_id": "scarah-screams",
+        "doll_id": "scarah-screams-ghoul-fair",
+        "doll_image": "images/character-dolls/scarah-screams/ghoul-fair.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoul Fair",
+        "character_id": "elissabat",
+        "doll_id": "elissabat-ghoul-fair",
+        "doll_image": "images/character-dolls/elissabat/ghoul-fair.png"
+      }
+    ]
+  },
+  {
+    "line_id": "ghouls-getaway",
+    "line_name": "Ghouls' Getaway",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghouls' Getaway",
+        "character_id": "spectra-vondergeist",
+        "doll_id": "spectra-vondergeist-ghouls-getaway",
+        "doll_image": "images/character-dolls/spectra-vondergeist/ghouls-getaway.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghouls' Getaway",
+        "character_id": "meowlody",
+        "doll_id": "meowlody-ghouls-getaway",
+        "doll_image": "images/character-dolls/meowlody/ghouls-getaway.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghouls' Getaway",
+        "character_id": "jane-boolittle",
+        "doll_id": "jane-boolittle-ghouls-getaway",
+        "doll_image": "images/character-dolls/jane-boolittle/ghouls-getaway.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghouls' Getaway",
+        "character_id": "jinafire-long",
+        "doll_id": "jinafire-long-ghouls-getaway",
+        "doll_image": "images/character-dolls/jinafire-long/ghouls-getaway.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghouls' Getaway",
+        "character_id": "elissabat",
+        "doll_id": "elissabat-ghouls-getaway",
+        "doll_image": "images/character-dolls/elissabat/ghouls-getaway.png"
+      }
+    ]
+  },
+  {
+    "line_id": "haunted",
+    "line_name": "Haunted",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Haunted",
+        "character_id": "kiyomi-haunterly",
+        "doll_id": "kiyomi-haunterly-haunted",
+        "doll_image": "images/character-dolls/kiyomi-haunterly/haunted.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Haunted",
+        "character_id": "porter-geiss",
+        "doll_id": "porter-geiss-haunted",
+        "doll_image": "images/character-dolls/porter-geiss/haunted.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Haunted",
+        "character_id": "river-styxx",
+        "doll_id": "river-styxx-haunted",
+        "doll_image": "images/character-dolls/river-styxx/haunted.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Haunted",
+        "character_id": "vandala-doubloons",
+        "doll_id": "vandala-doubloons-haunted",
+        "doll_image": "images/character-dolls/vandala-doubloons/haunted.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Haunted",
+        "character_id": "spectra-vondergeist",
+        "doll_id": "spectra-vondergeist-haunted",
+        "doll_image": "images/character-dolls/spectra-vondergeist/haunted.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Haunted",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-haunted",
+        "doll_image": "images/character-dolls/clawdeen-wolf/haunted.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Haunted",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-haunted",
+        "doll_image": "images/character-dolls/draculaura/haunted.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Haunted",
+        "character_id": "rochelle-goyle",
+        "doll_id": "rochelle-goyle-haunted",
+        "doll_image": "images/character-dolls/rochelle-goyle/haunted.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Haunted",
+        "character_id": "twyla-boogeyman",
+        "doll_id": "twyla-boogeyman-haunted",
+        "doll_image": "images/character-dolls/twyla-boogeyman/haunted.png"
+      }
+    ]
+  },
+  {
+    "line_id": "great-scarrier-reef",
+    "line_name": "Great Scarrier Reef",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Great Scarrier Reef",
+        "character_id": "kala-merri",
+        "doll_id": "kala-merri-great-scarrier-reef",
+        "doll_image": "images/character-dolls/kala-merri/great-scarrier-reef.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Great Scarrier Reef",
+        "character_id": "peri-and-pearl-serpentine",
+        "doll_id": "peri-and-pearl-serpentine-great-scarrier-reef",
+        "doll_image": "images/character-dolls/peri-and-pearl-serpentine/great-scarrier-reef.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Great Scarrier Reef",
+        "character_id": "posea-reef",
+        "doll_id": "posea-reef-great-scarrier-reef",
+        "doll_image": "images/character-dolls/posea-reef/great-scarrier-reef.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Great Scarrier Reef",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-great-scarrier-reef",
+        "doll_image": "images/character-dolls/clawdeen-wolf/great-scarrier-reef.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Great Scarrier Reef",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-great-scarrier-reef",
+        "doll_image": "images/character-dolls/draculaura/great-scarrier-reef.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Great Scarrier Reef",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-great-scarrier-reef",
+        "doll_image": "images/character-dolls/frankie-stein/great-scarrier-reef.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Great Scarrier Reef",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-great-scarrier-reef",
+        "doll_image": "images/character-dolls/lagoona-blue/great-scarrier-reef.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Great Scarrier Reef",
+        "character_id": "toralei-stripe",
+        "doll_id": "toralei-stripe-great-scarrier-reef",
+        "doll_image": "images/character-dolls/toralei-stripe/great-scarrier-reef.png"
+      }
+    ]
+  },
+  {
+    "line_id": "scare-&-makeup",
+    "line_name": "Scare & Makeup",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scare & Makeup",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-scare-&-makeup",
+        "doll_image": "images/character-dolls/clawdeen-wolf/scare-&-makeup.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scare & Makeup",
+        "character_id": "viperine-gorgon",
+        "doll_id": "viperine-gorgon-scare-&-makeup",
+        "doll_image": "images/character-dolls/viperine-gorgon/scare-&-makeup.png"
+      }
+    ]
+  },
+  {
+    "line_id": "designer-booo-tique",
+    "line_name": "Designer Booo-tique",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Designer Booo-tique",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-designer-booo-tique",
+        "doll_image": "images/character-dolls/frankie-stein/designer-booo-tique.png"
+      }
+    ]
+  },
+  {
+    "line_id": "loves-not-dead",
+    "line_name": "Love's Not Dead",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Love's Not Dead",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-loves-not-dead",
+        "doll_image": "images/character-dolls/ghoulia-yelps/loves-not-dead.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Love's Not Dead",
+        "character_id": "sloman-mortavitch",
+        "doll_id": "sloman-mortavitch-loves-not-dead",
+        "doll_image": "images/character-dolls/sloman-mortavitch/loves-not-dead.png"
+      }
+    ]
+  },
+  {
+    "line_id": "love-in-scaris",
+    "line_name": "Love in Scaris",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Love in Scaris",
+        "character_id": "rochelle-goyle",
+        "doll_id": "rochelle-goyle-love-in-scaris",
+        "doll_image": "images/character-dolls/rochelle-goyle/love-in-scaris.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Love in Scaris",
+        "character_id": "garrott-du-roque",
+        "doll_id": "garrott-du-roque-love-in-scaris",
+        "doll_image": "images/character-dolls/garrott-du-roque/love-in-scaris.png"
+      }
+    ]
+  },
+  {
+    "line_id": "wheel-love",
+    "line_name": "Wheel Love",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Wheel Love",
+        "character_id": "lagoona-blue",
+        "doll_id": "lagoona-blue-wheel-love",
+        "doll_image": "images/character-dolls/lagoona-blue/wheel-love.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Wheel Love",
+        "character_id": "gillington-webber",
+        "doll_id": "gillington-webber-wheel-love",
+        "doll_image": "images/character-dolls/gillington-webber/wheel-love.png"
+      }
+    ]
+  },
+  {
+    "line_id": "maul-monsteristas",
+    "line_name": "Maul Monsteristas",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Maul Monsteristas",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-maul-monsteristas",
+        "doll_image": "images/character-dolls/clawdeen-wolf/maul-monsteristas.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Maul Monsteristas",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-maul-monsteristas",
+        "doll_image": "images/character-dolls/draculaura/maul-monsteristas.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Maul Monsteristas",
+        "character_id": "gigi-grant",
+        "doll_id": "gigi-grant-maul-monsteristas",
+        "doll_image": "images/character-dolls/gigi-grant/maul-monsteristas.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Maul Monsteristas",
+        "character_id": "invisi-billy",
+        "doll_id": "invisi-billy-maul-monsteristas",
+        "doll_image": "images/character-dolls/invisi-billy/maul-monsteristas.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Maul Monsteristas",
+        "character_id": "spectra-vondergeist",
+        "doll_id": "spectra-vondergeist-maul-monsteristas",
+        "doll_image": "images/character-dolls/spectra-vondergeist/maul-monsteristas.png"
+      }
+    ]
+  },
+  {
+    "line_id": "ghoulebrities-in-londoom",
+    "line_name": "Ghoulebrities in Londoom",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoulebrities in Londoom",
+        "character_id": "catty-noir",
+        "doll_id": "catty-noir-ghoulebrities-in-londoom",
+        "doll_image": "images/character-dolls/catty-noir/ghoulebrities-in-londoom.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoulebrities in Londoom",
+        "character_id": "elissabat",
+        "doll_id": "elissabat-ghoulebrities-in-londoom",
+        "doll_image": "images/character-dolls/elissabat/ghoulebrities-in-londoom.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Ghoulebrities in Londoom",
+        "character_id": "viperine-gorgon",
+        "doll_id": "viperine-gorgon-ghoulebrities-in-londoom",
+        "doll_image": "images/character-dolls/viperine-gorgon/ghoulebrities-in-londoom.png"
+      }
+    ]
+  },
+  {
+    "line_id": "wheelin-werecats",
+    "line_name": "Wheelin' Werecats",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Wheelin' Werecats",
+        "character_id": "meowlody",
+        "doll_id": "meowlody-wheelin-werecats",
+        "doll_image": "images/character-dolls/meowlody/wheelin-werecats.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Wheelin' Werecats",
+        "character_id": "purrsephone",
+        "doll_id": "purrsephone-wheelin-werecats",
+        "doll_image": "images/character-dolls/purrsephone/wheelin-werecats.png"
+      }
+    ]
+  },
+  {
+    "line_id": "gore-geous-ghoul",
+    "line_name": "Gore-Geous Ghoul ",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Gore-Geous Ghoul ",
+        "character_id": "skelita-calaveras",
+        "doll_id": "skelita-calaveras-gore-geous-ghoul",
+        "doll_image": "images/character-dolls/skelita-calaveras/gore-geous-ghoul.png"
+      }
+    ]
+  },
+  {
+    "line_id": "frightfully-tall",
+    "line_name": "Frightfully Tall",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Frightfully Tall",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-frightfully-tall",
+        "doll_image": "images/character-dolls/clawdeen-wolf/frightfully-tall.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Frightfully Tall",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-frightfully-tall",
+        "doll_image": "images/character-dolls/draculaura/frightfully-tall.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Frightfully Tall",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-frightfully-tall",
+        "doll_image": "images/character-dolls/frankie-stein/frightfully-tall.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Frightfully Tall",
+        "character_id": "elissabat",
+        "doll_id": "elissabat-frightfully-tall",
+        "doll_image": "images/character-dolls/elissabat/frightfully-tall.png"
+      }
+    ]
+  },
+  {
+    "line_id": "scream-&-sugar",
+    "line_name": "Scream & Sugar",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scream & Sugar",
+        "character_id": "amanita-nightshade",
+        "doll_id": "amanita-nightshade-scream-&-sugar",
+        "doll_image": "images/character-dolls/amanita-nightshade/scream-&-sugar.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scream & Sugar",
+        "character_id": "nefera-de-nile",
+        "doll_id": "nefera-de-nile-scream-&-sugar",
+        "doll_image": "images/character-dolls/nefera-de-nile/scream-&-sugar.png"
+      }
+    ]
+  },
+  {
+    "line_id": "sleepover",
+    "line_name": "Sleepover",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Sleepover",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-sleepover",
+        "doll_image": "images/character-dolls/clawdeen-wolf/sleepover.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Sleepover",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-sleepover",
+        "doll_image": "images/character-dolls/draculaura/sleepover.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Sleepover",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-sleepover",
+        "doll_image": "images/character-dolls/frankie-stein/sleepover.png"
+      }
+    ]
+  },
+  {
+    "line_id": "campus-stroll",
+    "line_name": "Campus Stroll",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Campus Stroll",
+        "character_id": "clawdeen-wolf",
+        "doll_id": "clawdeen-wolf-campus-stroll",
+        "doll_image": "images/character-dolls/clawdeen-wolf/campus-stroll.png"
+      }
+    ]
+  },
+  {
+    "line_id": "powder-room",
+    "line_name": "Powder Room",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Powder Room",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-powder-room",
+        "doll_image": "images/character-dolls/draculaura/powder-room.png"
+      }
+    ]
+  },
+  {
+    "line_id": "scooter",
+    "line_name": "Scooter",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Scooter",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-scooter",
+        "doll_image": "images/character-dolls/ghoulia-yelps/scooter.png"
+      }
+    ]
+  },
+  {
+    "line_id": "draculocker",
+    "line_name": "Draculocker",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Draculocker",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-draculocker",
+        "doll_image": "images/character-dolls/draculaura/draculocker.png"
+      }
+    ]
+  },
+  {
+    "line_id": "die-ner",
+    "line_name": "Die-ner",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Die-ner",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-die-ner",
+        "doll_image": "images/character-dolls/draculaura/die-ner.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Die-ner",
+        "character_id": "operetta",
+        "doll_id": "operetta-die-ner",
+        "doll_image": "images/character-dolls/operetta/die-ner.png"
+      }
+    ]
+  },
+  {
+    "line_id": "roadster",
+    "line_name": "Roadster",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Roadster",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-roadster",
+        "doll_image": "images/character-dolls/draculaura/roadster.png"
+      }
+    ]
+  },
+  {
+    "line_id": "collector",
+    "line_name": "Collector",
+    "dolls": [
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "Collector",
+        "character_id": "draculaura",
+        "doll_id": "draculaura-collector",
+        "doll_image": "images/character-dolls/draculaura/collector.png"
+      }
+    ]
+  },
+  {
+    "line_id": "sdcc",
+    "line_name": "SDCC",
+    "dolls": [
+      {
+        "spec": "Black & White",
+        "spec_id": "b&w",
+        "full_line_name": "SDCC - Black & White",
+        "character_id": "frankie-stein",
+        "doll_id": "frankie-stein-sdcc-b&w",
+        "doll_image": "images/character-dolls/frankie-stein/sdcc-b&w.png"
+      },
+      {
+        "spec": "Dead Fast",
+        "spec_id": "dead-fast",
+        "full_line_name": "SDCC - Dead Fast",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-sdcc-dead-fast",
+        "doll_image": "images/character-dolls/ghoulia-yelps/sdcc-dead-fast.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "SDCC",
+        "character_id": "ghoulia-yelps",
+        "doll_id": "ghoulia-yelps-sdcc",
+        "doll_image": "images/character-dolls/ghoulia-yelps/sdcc.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "SDCC",
+        "character_id": "djinni-grant",
+        "doll_id": "djinni-grant-sdcc",
+        "doll_image": "images/character-dolls/djinni-grant/sdcc.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "SDCC",
+        "character_id": "kieran-valentine",
+        "doll_id": "kieran-valentine-sdcc",
+        "doll_image": "images/character-dolls/kieran-valentine/sdcc.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "SDCC",
+        "character_id": "robecca-steam",
+        "doll_id": "robecca-steam-sdcc",
+        "doll_image": "images/character-dolls/robecca-steam/sdcc.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "SDCC",
+        "character_id": "iris-clops",
+        "doll_id": "iris-clops-sdcc",
+        "doll_image": "images/character-dolls/iris-clops/sdcc.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "SDCC",
+        "character_id": "manny-taur",
+        "doll_id": "manny-taur-sdcc",
+        "doll_image": "images/character-dolls/manny-taur/sdcc.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "SDCC",
+        "character_id": "scarah-screams",
+        "doll_id": "scarah-screams-sdcc",
+        "doll_image": "images/character-dolls/scarah-screams/sdcc.png"
+      },
+      {
+        "spec": "",
+        "spec_id": "",
+        "full_line_name": "SDCC",
+        "character_id": "hoodude-voodoo",
+        "doll_id": "hoodude-voodoo-sdcc",
+        "doll_image": "images/character-dolls/hoodude-voodoo/sdcc.png"
       }
     ]
   }

@@ -53,6 +53,20 @@
   border-color: #ff0033;
 }
 
+/* Partial con dirección: mantiene el amarillo */
+.cell.partial-higher,
+.cell.partial-lower {
+  background-color: #ffc107;
+  border-color: #d39e00;
+  color: black;
+}
+
+/* Flecha sobre el fondo amarillo */
+.cell.partial-higher .cell-arrow-bg,
+.cell.partial-lower .cell-arrow-bg {
+  color: rgba(0, 0, 0, 0.35);
+}
+
 /* La flecha gigante de fondo */
 .cell-arrow-bg {
   position: absolute;
