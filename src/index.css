@@ -401,6 +401,8 @@ a { color: var(--mh-pink-light); }
   display: flex;
   gap: 10px;
   margin-bottom: 10px;
+  justify-content: center;
+  text-align: center;
   animation: mh-row-enter .35s ease both;
 }
 .cell {
