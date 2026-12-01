@@ -21,8 +21,8 @@ const Row = ({ guessedCharacter, secretCharacter }) => {
 
         // Obtenemos la flecha correspondiente para el número de muñecas, si es necesario
         let arrow = null;
-        if (cellStatus === 'higher') arrow = '▲'; // Flecha hacia arriba
-        if (cellStatus === 'lower')  arrow = '▼'; // Flecha hacia abajo
+        if (cellStatus === 'higher' || cellStatus === 'partial-higher') arrow = '▲'; // Flecha hacia arriba
+        if (cellStatus === 'lower' || cellStatus === 'partial-lower')  arrow = '▼'; // Flecha hacia abajo
 
         return (
           <div 
