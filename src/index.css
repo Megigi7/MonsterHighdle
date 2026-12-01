@@ -391,7 +391,11 @@ a { color: var(--mh-pink-light); }
   padding: 0 3px 7px;
   border-bottom: 2px solid var(--mh-teal);
 }
-.board-rows { width: max-content; min-width: 100%; }
+.board-rows {
+  width: max-content; 
+  min-width: 100%; 
+  justify-content: center;
+}
 
 .character-row {
   display: flex;
